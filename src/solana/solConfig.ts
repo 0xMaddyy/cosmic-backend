@@ -1,6 +1,6 @@
 import { PublicKey } from "@solana/web3.js";
 
-const devmode = true
+const devmode = false
 type BlessingType = '10%' | '20%' | '30%' | '40%' | '50%' | '75%' | '100%' | 'FreeMint';
 type BlessingId = '10' | '20' | '30' | '40' | '50' | '75' | '100' | 'FreeMint';
 type BlessingMultiplier = '10' | '20' | '30' | '40' | '50' | '75' | '100' | '1000';
@@ -22,9 +22,9 @@ export const config = devmode ? {
 } : {
     SOLANA_RPC: "https://mainnet.helius-rpc.com/?api-key=d4079cbf-5910-429e-b9d0-d77d6c3bfe97",
     proPassCollection: new PublicKey("FTuWM9G7e7iPPvSUn1yLtoQT9psBCeLWr3cn5uPNywaE"),
-    proPassTreeAddress: new PublicKey("6r2tL36z4VHsDdpYGucodahBSdjF3Dmdtc59RrhmkPfR"),
-    blessingCollection: new PublicKey("FTuWM9G7e7iPPvSUn1yLtoQT9psBCeLWr3cn5uPNywaE"),
-    programId: new PublicKey("9NTt8AW8aMmhyGYy9ffQjNsMqx34SryqS6JKSLX1bnZy"),
+    proPassTreeAddress: new PublicKey("6DuegthmpENiQ79UzWAb62w7qYLqgKuhAxayBtC9Z6eW"),
+    blessingCollection: new PublicKey("2hoGsGKK7sEqmd6mfuDEJhJgh279obebKUkXCfaCaUn1"),
+    programId: new PublicKey("7dW8nM2KybHXX6RhKVwXZRC9uAksFgXMNmNivYd5qLgk"),
 }
 
 export const blessingJsonUriPrefix = "https://info.cosmiccapybaras.com/blessing-data"

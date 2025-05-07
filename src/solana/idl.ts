@@ -1,5 +1,5 @@
 export type BlessingContract = {
-  "address": "G2xFxCAVr5ccAvxU6ry2kb98Rrh44YzW4b1vwZFGfqzT",
+  "address": "7dW8nM2KybHXX6RhKVwXZRC9uAksFgXMNmNivYd5qLgk",
   "metadata": {
     "name": "capybaraContract",
     "version": "0.1.0",
@@ -531,7 +531,7 @@ export type BlessingContract = {
 };
 
 export const IDL: BlessingContract = {
-  "address": "G2xFxCAVr5ccAvxU6ry2kb98Rrh44YzW4b1vwZFGfqzT",
+  "address": "7dW8nM2KybHXX6RhKVwXZRC9uAksFgXMNmNivYd5qLgk",
   "metadata": {
     "name": "capybaraContract",
     "version": "0.1.0",
